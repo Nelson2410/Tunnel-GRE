@@ -24,8 +24,6 @@
 Ce projet met en oeuvre un tunnel GRE entre deux routeurs de site, relies par un routeur ISP jouant le role de reseau public.  
 L'objectif est d'assurer la communication inter-sites entre VLANs distants comme s'ils etaient sur une meme infrastructure etendue.
 
-**Contexte portfolio:** ce livrable met en avant la conception reseau, la configuration des equipements et la validation technique du fonctionnement inter-sites.
-
 ### Objectifs pedagogiques
 
 - Etablir un tunnel GRE fonctionnel sur WAN public.
